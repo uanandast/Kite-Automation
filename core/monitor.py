@@ -62,7 +62,7 @@ placed_sl_orders = {}
 # Optional startup override in rupees. Set a positive value (for example,
 # 5000.0) to use a fixed maximum loss instead of MARGIN_BUFFER. Dashboard
 # changes still take effect immediately for the running process.
-HARDCODED_MAX_LOSS_AMOUNT: float | None = 1500
+HARDCODED_MAX_LOSS_AMOUNT: float | None = None
 
 
 def get_margin():
